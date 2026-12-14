@@ -128,6 +128,13 @@ h4{
     background-color:burlywood;
     float:left;
 }
+/* フッター　*/
+footer{
+    clear:both;
+    padding:20px;
+    text-align:right;
+    background-color:bisque;
+}
          <img src="images/logo.png">
             <h1>マテリアルスイーツ</h1>
             <p>伝統と素材にこだわった季節のフルーツを使用したスイーツのお店です。</p>
